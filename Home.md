@@ -1,1 +1,1 @@
-Welcome to the grim-gamers wiki!
+[Brainstorming Document](https://github.com/sundowns/grim-gamers/wiki/Brainstorming)
