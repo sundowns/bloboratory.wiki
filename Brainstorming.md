@@ -51,6 +51,7 @@
 
 ## Stretch Goals
 
+* Multiple spawn points
 * Random dispersing of obstacle tiles to mix-up tower placement/strategy each time
 * On-path, non-obstacle towers.
 * Tiers of base towers.
