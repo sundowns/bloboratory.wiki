@@ -10,7 +10,7 @@
 
 * Mazing Tower defense.
 * Game is broken into rounds, started by the player. Between rounds the player has time to build whatever they want.
-* Building is disabled between rounds, but there are controls to change game speed.
+* Building is disabled during rounds, but there are controls to change game speed.
 * Player unlocks new base towers/mutations each round.
 * Initially unlocks will be a flat selection, stretch goal to add tech tree.
 * Blueprint/base of a tower is the mechanical component.
