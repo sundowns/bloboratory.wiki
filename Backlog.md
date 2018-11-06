@@ -10,11 +10,12 @@
 - [ ] Add currency and price values for towers/mazing/mutations/etc
 - [x] Add yield for fragging enemies
 - [ ] Add an audio library in some way
-- [ ] Add a player/inventory object to handle unlocks/tower slots/currency
-- [ ] Display transparent current tower image when in 'placing tower' mode
+- [x] Add a player/inventory object to handle tower slots/currency
+- [x] Display transparent current tower image when in 'placing tower' mode
 - [ ] Add a 'next round' button that can only be activated in build phase, when optimal path exists
 - [ ] Handle invalid path in the build phase somehow (big fuck off text?)
 - [ ] Add concept of mutator component
+- [ ] Add mutatator unlockables to player controller
 - [ ] Add lookup table for specific combinations values + update function + other shit
 - [ ] Add other mutators, fire, poison, lightning, cold
 - [ ] Add desk fan tower?
