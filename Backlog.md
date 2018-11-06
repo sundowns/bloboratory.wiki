@@ -15,12 +15,13 @@
 - [x] Display transparent current tower image when in 'placing tower' mode
 - [ ] Add a 'next round' button that can only be activated in build phase, when optimal path exists
 - [ ] Handle invalid path in the build phase somehow (big fuck off text?)
-- [ ] Add concept of mutator component
+- [ ] Add concept of mutations
 - [ ] Add mechanics to unlock new base towers
 - [ ] Add mutatator unlockables to player controller
 - [ ] Add lookup table for specific combinations values + update function + other shit
 - [ ] Add other mutators, fire, poison, lightning, cold
 - [ ] Add desk fan tower?
+- [ ] Add a splash screen with credits
 
 ## Art
 
@@ -49,3 +50,6 @@
 - [ ] Create some backing BEATS
 - [ ] Create a sound for starting a new round
 - [ ] Create a sound for enemy leaking
+
+## Stretch Goals
+- [ ] do things
