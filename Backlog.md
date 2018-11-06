@@ -6,8 +6,8 @@
 - [x] Allow targeting of enemies
 - [x] Add a spudgun
 - [ ] Allow tower to rotate/aim at an enemy
-- [ ] Allow selection of existing towers
-- [ ] Add remove/refunding of selected tower
+- [x] Allow selection of existing towers
+- [ ] Add removal/refunding of selected tower
 - [ ] Add currency and price values for towers/mazing/mutations/etc
 - [x] Add yield for fragging enemies
 - [ ] Add an audio library in some way
