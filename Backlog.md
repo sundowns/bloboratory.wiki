@@ -7,7 +7,8 @@
 - [ ] Allow tower to rotate/aim at an enemy
 - [ ] Allow selection of existing towers
 - [ ] Add remove/refunding of selected tower
-- [ ] Add currency and values for towers/mazing/mutations/etc
+- [ ] Add currency and price values for towers/mazing/mutations/etc
+- [ ] Add yield for fragging enemies
 - [ ] Add an audio library in some way
 - [ ] Add a player/inventory object to handle unlocks/tower slots/currency
 - [ ] Display transparent current tower image when in 'placing tower' mode
