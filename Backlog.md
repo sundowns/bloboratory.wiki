@@ -9,6 +9,7 @@
 - [ ] Add remove/refunding of selected tower
 - [ ] Add currency and values for towers/mazing/mutations/etc
 - [ ] Add an audio library in some way
+- [ ] Add a player/inventory object to handle unlocks/tower slots/currency
 - [ ] Display transparent current tower image when in 'placing tower' mode
 - [ ] Add a 'next round' button that can only be activated in build phase, when optimal path exists
 - [ ] Handle invalid path in the build phase somehow (big fuck off text?)
