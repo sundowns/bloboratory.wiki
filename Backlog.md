@@ -4,6 +4,7 @@
 
 - [x] Add a saw
 - [x] Allow targeting of enemies
+- [x] Add a spudgun
 - [ ] Allow tower to rotate/aim at an enemy
 - [ ] Allow selection of existing towers
 - [ ] Add remove/refunding of selected tower
