@@ -16,14 +16,14 @@
 - [ ] Add a 'next round' button that can only be activated in build phase, when optimal path exists
 - [ ] Handle invalid path in the build phase somehow (big fuck off text?)
 - [x] Add concept of mutations
-- [ ] Add mechanics to unlock new base towers
 - [ ] Add lookup table for specific combinations values + update function + other shit
 - [ ] Add other mutators, ~fire~, poison, lightning, cold
-- [ ] Add crucible (costs scrap) to generate income for a specific mutator (from enemy kills/ or round wins?) 
-- [ ] Add mutatator unlockables to player controller
-- [ ] Add factory to generate unlocks (WIP idea - dont commit yet)
 - [ ] Add desk fan tower?
 - [ ] Add a splash screen with credits
+- [ ] Add crucible (costs scrap) to generate income for a specific mutator (from enemy kills/ or round wins?) 
+- [ ] Add mutatator unlockables to player controller
+- [ ] Add mechanics to unlock new base towers
+- [ ] Add factory to generate unlocks (WIP idea - dont commit yet)
 
 ## Art
 
