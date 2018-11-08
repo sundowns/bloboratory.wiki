@@ -7,19 +7,21 @@
 - [x] Add a spudgun
 - [ ] Allow tower to rotate/aim at an enemy
 - [x] Allow selection of existing towers
-- [ ] Add removal/refunding of selected tower
-- [ ] Add currency and price values for towers/mazing/mutations/etc
+- [x] Add removal/refunding of selected tower
+- [x] Add currency and price values for towers/mazing/
 - [x] Add yield for fragging enemies
-- [ ] Add an audio library in some way
+- [ ] Add an audio library for sfx
 - [x] Add a player/inventory object to handle tower slots/currency
 - [x] Display transparent current tower image when in 'placing tower' mode
 - [ ] Add a 'next round' button that can only be activated in build phase, when optimal path exists
 - [ ] Handle invalid path in the build phase somehow (big fuck off text?)
-- [ ] Add concept of mutations
+- [x] Add concept of mutations
 - [ ] Add mechanics to unlock new base towers
-- [ ] Add mutatator unlockables to player controller
 - [ ] Add lookup table for specific combinations values + update function + other shit
-- [ ] Add other mutators, fire, poison, lightning, cold
+- [ ] Add other mutators, ~fire~, poison, lightning, cold
+- [ ] Add crucible (costs scrap) to generate income for a specific mutator (from enemy kills/ or round wins?) 
+- [ ] Add mutatator unlockables to player controller
+- [ ] Add factory to generate unlocks (WIP idea - dont commit yet)
 - [ ] Add desk fan tower?
 - [ ] Add a splash screen with credits
 
@@ -28,14 +30,15 @@
 - [x] Create sprite for base saw
 - [x] Create sprite for fire saw
 - [ ] Create sprite for enemy
-- [ ] Create sprite for spud gun (or anything that fits the rapid-fire archetype)
+- [x] Create sprite for cannon (or anything that fits the rapid-fire archetype)
 - [ ] Create recolours of saw (poison, lightning, cold)
-- [ ] Create recolours of spud gun
+- [ ] Create recolours of cannon
 - [ ] Create mazing block sprite
 - [ ] Create sprite for goal (a checkered flag?)
 - [ ] Create sprite for spawner
 - [ ] Simple terrain tile
 - [ ] Simple wall/boundary tile
+- [ ] Create artwork for crucible (and factory?)
 
 ## Audio
 
