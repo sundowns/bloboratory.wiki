@@ -10,6 +10,7 @@
 - [x] Add removal/refunding of selected tower
 - [x] Add currency and price values for towers/mazing/
 - [x] Add yield for fragging enemies
+- [ ] Prevent selecting a tower to place when the player cant afford it
 - [ ] Add an audio library for sfx
 - [x] Add a player/inventory object to handle tower slots/currency
 - [x] Display transparent current tower image when in 'placing tower' mode
