@@ -13,9 +13,14 @@
 - [ ] Add an audio library for sfx
 - [x] Add a player/inventory object to handle tower slots/currency
 - [x] Display transparent current tower image when in 'placing tower' mode
-- [ ] Add a 'next round' button that can only be activated in build phase, when optimal path exists
+- [ ] Add the concept of a build phase, where enemies can not spawn.
+- [ ] Prevent placing of towers during the 'enemy phase'
 - [ ] Handle invalid path in the build phase somehow (big fuck off text?)
 - [x] Add concept of mutations
+- [ ] Add a UI library (nuklear? suit?)
+- [ ] Add a UI panel for currencies (scrap + each mutation)
+- [ ] Add a UI button
+- [ ] Add a UI 'next round' button that can only be activated in build phase, when optimal path exists
 - [ ] Add lookup table for specific combinations values + update function + other shit
 - [ ] Add other mutators, ~fire~, lightning, cold
 - [ ] Add desk fan tower?
