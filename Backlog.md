@@ -17,7 +17,7 @@
 - [ ] Handle invalid path in the build phase somehow (big fuck off text?)
 - [x] Add concept of mutations
 - [ ] Add lookup table for specific combinations values + update function + other shit
-- [ ] Add other mutators, ~fire~, poison, lightning, cold
+- [ ] Add other mutators, ~fire~, lightning, cold
 - [ ] Add desk fan tower?
 - [ ] Add a splash screen with credits
 - [ ] Add crucible (costs scrap) to generate income for a specific mutator (from enemy kills/ or round wins?) 
@@ -55,4 +55,4 @@
 - [ ] Create a sound for enemy leaking
 
 ## Stretch Goals
-- [ ] do things
+- [ ] Add poison mutator (effect, lookups, art, audio)
