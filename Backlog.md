@@ -19,7 +19,7 @@
 - [ ] Add crucible (costs scrap) to generate income for a specific mutator (from enemy kills/ or round wins?) 
 - [ ] Add mutatator unlockables to player controller (made redundant by the above?)
 - [ ] Add mechanics to unlock new base towers (a factory possibly?)
-- [ ] Revisit mouse camera controls (look up how RTS do it tbqh)
+- [ ] Experiment with a circular hitbox/trigger area for camera mouse panning instead of current rectangular system.
 - [ ] Add lookup table for specific base/mutation combinations values + update function (possibly stretch/not needed)
 
 - [x] Add a saw
