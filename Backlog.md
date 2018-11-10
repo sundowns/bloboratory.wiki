@@ -44,7 +44,8 @@
 - [x] Create sprite for fire saw
 - [x] Create sprite for enemy
 - [x] Create sprite for cannon (or anything that fits the rapid-fire archetype)
-- [ ] Create recolours of saw (poison, lightning, cold)
+- [ ] Create particle effect for the three elements
+- [ ] Create recolours of saw (lightning, cold)
 - [ ] Create recolours of cannon
 - [ ] Create mazing block sprite
 - [ ] Create sprite for goal (a checkered flag?)
