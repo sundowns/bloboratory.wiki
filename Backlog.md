@@ -11,11 +11,9 @@
 - [ ] Handle invalid path in the build phase somehow (big fuck off text?)
 - [ ] Add a UI library (nuklear? suit?)
 - [ ] Add a UI panel for currencies (scrap + each mutation)
-- [ ] Add a UI button
 - [ ] Add a UI 'next round' button that can only be activated in build phase, when optimal path exists
 - [ ] Add lookup table for specific combinations values + update function + other shit
 - [ ] Add other mutators, ~fire~, lightning, cold
-- [ ] Add desk fan tower?
 - [ ] Add a splash screen with credits
 - [ ] Add crucible (costs scrap) to generate income for a specific mutator (from enemy kills/ or round wins?) 
 - [ ] Add mutatator unlockables to player controller
@@ -68,4 +66,6 @@
 - [ ] Create a sound for enemy leaking
 
 ## Stretch Goals
+- [ ] Allow the user to dictate the wave they receive from the crucible
 - [ ] Add poison mutator (effect, lookups, art, audio)
+- [ ] Add desk fan tower?
