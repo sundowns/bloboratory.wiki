@@ -14,7 +14,7 @@
 - [ ] Add a 'facing' direction for enemies and rotate sprite accordingly
 - [ ] Add an enemy health bar (maybe?)
 - [ ] Prevent selecting a tower to place when the player cant afford it
-- [ ] Add an audio library for sfx
+- [ ] Add an audio library for sfx (might not be necessary)
 - [x] Add a player/inventory object to handle tower slots/currency
 - [x] Display transparent current tower image when in 'placing tower' mode
 - [ ] Add the concept of a build phase, where enemies can not spawn.
