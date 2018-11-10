@@ -2,25 +2,13 @@
 
 ## Mechanics
 
-- [x] Add a saw
-- [x] Allow targeting of enemies
-- [x] Add a spudgun
-- [x] Allow tower to rotate/aim at an enemy
-- [x] Move turret projectile spawning from centre of turret to end of barrel (maths YIKES)
-- [x] Allow selection of existing towers
-- [x] Add removal/refunding of selected tower
-- [x] Add currency and price values for towers/mazing/
-- [x] Add yield for fragging enemies
+
 - [ ] Add a 'facing' direction for enemies and rotate sprite accordingly
 - [ ] Add an enemy health bar (maybe?)
-- [ ] Prevent selecting a tower to place when the player cant afford it
 - [ ] Add an audio library for sfx (might not be necessary)
-- [x] Add a player/inventory object to handle tower slots/currency
-- [x] Display transparent current tower image when in 'placing tower' mode
 - [ ] Add the concept of a build phase, where enemies can not spawn.
 - [ ] Prevent placing of towers during the 'enemy phase'
 - [ ] Handle invalid path in the build phase somehow (big fuck off text?)
-- [x] Add concept of mutations
 - [ ] Add a UI library (nuklear? suit?)
 - [ ] Add a UI panel for currencies (scrap + each mutation)
 - [ ] Add a UI button
@@ -35,11 +23,26 @@
 - [ ] Add factory to generate unlocks (WIP idea - dont commit yet)
 - [ ] Revisit mouse camera controls (look up how RTS do it tbqh)
 
+- [x] Add a saw
+- [x] Allow targeting of enemies
+- [x] Add a spudgun
+- [x] Allow tower to rotate/aim at an enemy
+- [x] Move turret projectile spawning from centre of turret to end of barrel (maths YIKES)
+- [x] Allow selection of existing towers
+- [x] Add removal/refunding of selected tower
+- [x] Add currency and price values for towers/mazing/
+- [x] Add yield for fragging enemies
+- [x] Prevent selecting a tower to place when the player cant afford it
+- [x] Add concept of mutations
+- [x] Add a player/inventory object to handle tower slots/currency
+- [x] Display transparent current tower image when in 'placing tower' mode
+- [x] Add enemy/blob animation
+
 ## Art
 
 - [x] Create sprite for base saw
 - [x] Create sprite for fire saw
-- [ ] Create sprite for enemy
+- [x] Create sprite for enemy
 - [x] Create sprite for cannon (or anything that fits the rapid-fire archetype)
 - [ ] Create recolours of saw (poison, lightning, cold)
 - [ ] Create recolours of cannon
@@ -57,9 +60,9 @@
 - [ ] Create sound for building a mazing block
 - [ ] Create sound for spud gun (or whatever we decide rapid fire thing is)
 - [ ] Create sound for mob spawning
-- [ ] Create sound for mob dieing ($$$ related maybe?)
+- [x] Create sound for mob dieing ($$$ related maybe?)
 - [ ] Create sound for deleting/refunding a tower
-- [ ] Create sound for mob taking damage (per tower? or maybe just generic)
+- [x] Create sound for mob taking damage (per tower? or maybe just generic)
 - [ ] Create some backing BEATS
 - [ ] Create a sound for starting a new round
 - [ ] Create a sound for enemy leaking
