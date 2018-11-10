@@ -6,7 +6,7 @@
 - [x] Allow targeting of enemies
 - [x] Add a spudgun
 - [x] Allow tower to rotate/aim at an enemy
-- [ ] Move turret projectile spawning from centre of turret to end of barrel (maths YIKES)
+- [x] Move turret projectile spawning from centre of turret to end of barrel (maths YIKES)
 - [x] Allow selection of existing towers
 - [x] Add removal/refunding of selected tower
 - [x] Add currency and price values for towers/mazing/
