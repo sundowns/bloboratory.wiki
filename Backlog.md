@@ -5,7 +5,6 @@
 - [x] Add a saw
 - [x] Allow targeting of enemies
 - [x] Add a spudgun
-- [ ] Fix exception for placing obstacle off grid @tom
 - [x] Allow tower to rotate/aim at an enemy
 - [ ] Move turret projectile spawning from centre of turret to end of barrel (maths YIKES)
 - [x] Allow selection of existing towers
