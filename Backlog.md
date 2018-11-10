@@ -5,6 +5,7 @@
 
 - [ ] Show health bar on mouse hover
 - [ ] Add an audio library for sfx (might not be necessary)
+- [ ] Address issue saw & enemy hitboxes clipping during corners (where they otherwise shouldnt). (ez bandadge -> shrink them?)
 - [ ] Add the concept of a build phase, where enemies can not spawn.
 - [ ] Prevent placing of towers during the 'enemy phase'
 - [ ] Handle invalid path in the build phase somehow (big fuck off text?)
