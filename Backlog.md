@@ -35,6 +35,7 @@
 - [x] Add a player/inventory object to handle tower slots/currency
 - [x] Display transparent current tower image when in 'placing tower' mode
 - [x] Add enemy/blob animation
+- [x] Add debuffs
 
 ## Art
 
