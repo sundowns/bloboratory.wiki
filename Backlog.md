@@ -3,7 +3,7 @@
 ## Mechanics
 
 
-- [ ] Add a 'facing' direction for enemies and rotate sprite accordingly
+- [x] Add a 'facing' direction for enemies and rotate sprite accordingly
 - [ ] Add an enemy health bar (maybe?)
 - [ ] Add an audio library for sfx (might not be necessary)
 - [ ] Add the concept of a build phase, where enemies can not spawn.
