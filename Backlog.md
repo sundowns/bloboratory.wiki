@@ -12,6 +12,7 @@
 - [x] Add currency and price values for towers/mazing/
 - [x] Add yield for fragging enemies
 - [ ] Add a 'facing' direction for enemies and rotate sprite accordingly
+- [ ] Add an enemy health bar (maybe?)
 - [ ] Prevent selecting a tower to place when the player cant afford it
 - [ ] Add an audio library for sfx
 - [x] Add a player/inventory object to handle tower slots/currency
