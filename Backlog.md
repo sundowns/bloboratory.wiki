@@ -65,16 +65,17 @@
 - [ ] Create sound for saw
 - [ ] Create sound for building a tower
 - [ ] Create sound for building a mazing block
-- [ ] Create sound for spud gun (or whatever we decide rapid fire thing is)
+- [ ] Create sound for cannon shooting
 - [ ] Create sound for mob spawning
 - [x] Create sound for mob dieing ($$$ related maybe?)
 - [ ] Create sound for deleting/refunding a tower
-- [x] Create sound for mob taking damage (per tower? or maybe just generic)
+- [x] Create sound for mob taking damage
 - [ ] Create some backing BEATS
 - [ ] Create a sound for starting a new round
 - [ ] Create a sound for enemy leaking
 
 ## Stretch Goals
 - [ ] Allow the user to dictate the wave they receive from the crucible
+- [ ] Add audio for DoT/mutation effects (fire sizzle, lightning zap?)
 - [ ] Add poison mutator (effect, lookups, art, audio)
 - [ ] Add desk fan tower?
