@@ -4,9 +4,9 @@
 
 - [ ] Add UI for upgrading a tower
 - [ ] Make saw hit per tick, not every frame
-- [ ] Implement other cannon versions (mutations)
+- [x] Implement other cannon versions (mutations)
 - [ ] Implement floor tiles
-- [ ] Implement obstacle sprite
+- [x] Implement obstacle sprite
 - [ ] Implement particle systems effects for debuffs
 - [x] Show health bar on mouse hover
 - [x] Add an audio library for sfx 
