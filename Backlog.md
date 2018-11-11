@@ -2,7 +2,9 @@
 
 ## Mechanics
 
+- [ ] Add UI for upgrading a tower
 - [ ] Make saw hit per tick, not every frame
+- [ ] Implement other cannon versions (mutations)
 - [ ] Implement floor tiles
 - [ ] Implement obstacle sprite
 - [ ] Implement particle systems effects for debuffs
