@@ -3,7 +3,7 @@
 ## Mechanics
 
 
-- [ ] Show health bar on mouse hover
+- [x] Show health bar on mouse hover
 - [ ] Add an audio library for sfx (might not be necessary)
 - [x] Address issue with saw & enemy hitboxes clipping during corners (where they otherwise shouldnt)
 - [x] Add the concept of a build phase, where enemies can not spawn.
