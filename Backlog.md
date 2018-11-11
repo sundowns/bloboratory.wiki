@@ -3,6 +3,9 @@
 ## Mechanics
 
 - [ ] Make saw hit per tick, not every frame
+- [ ] Implement floor tiles
+- [ ] Implement obstacle sprite
+- [ ] Implement particle systems effects for debuffs
 - [x] Show health bar on mouse hover
 - [x] Add an audio library for sfx 
 - [x] Address issue with saw & enemy hitboxes clipping during corners (where they otherwise shouldnt)
