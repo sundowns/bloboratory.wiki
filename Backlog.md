@@ -11,7 +11,7 @@
 - [ ] Visualize invalid path during the build phase somehow
 - [x] Add a UI library (nuklear? suit?)
 - [ ] Add a UI panel for currencies (scrap + each mutation)
-- [ ] Add a UI 'next round' button that can only be activated in build phase, when optimal path exists
+- [x] Add a UI 'next round' button that can only be activated in build phase, when optimal path exists
 - [ ] Implement cold/ice mutation attack function
 - [ ] Implement electric mutation attack function
 - [ ] Add a splash screen with credits
