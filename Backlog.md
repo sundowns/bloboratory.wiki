@@ -50,7 +50,7 @@
 - [ ] Create recolours of saw (lightning, cold)
 - [ ] Create recolours of cannon
 - [ ] Create mazing block sprite
-- [ ] Create different blob enemies for elements
+- [x] Create different blob enemies for elements
 - [x] Create sprite for goal (a checkered flag?)
 - [ ] Create sprite for spawner
 - [ ] Simple terrain tile
