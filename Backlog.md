@@ -4,7 +4,7 @@
 
 
 - [x] Show health bar on mouse hover
-- [ ] Add an audio library for sfx (might not be necessary)
+- [x] Add an audio library for sfx 
 - [x] Address issue with saw & enemy hitboxes clipping during corners (where they otherwise shouldnt)
 - [x] Add the concept of a build phase, where enemies can not spawn.
 - [x] Prevent placing of towers during the 'enemy phase'
