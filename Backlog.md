@@ -53,12 +53,12 @@
 - [x] Create sprite for cannon (or anything that fits the rapid-fire archetype)
 - [ ] Create particle effect for the three elements
 - [ ] Create recolours of saw (lightning, cold)
-- [ ] Create recolours of cannon
-- [ ] Create mazing block sprite
+- [x] Create recolours of cannon
+- [x] Create mazing block sprite
 - [x] Create different blob enemies for elements
 - [x] Create sprite for goal (a checkered flag?)
 - [ ] Create sprite for spawner
-- [ ] Simple terrain tile
+- [x] Simple terrain tile
 - [ ] Simple wall/boundary tile
 - [ ] Create artwork for crucible (and factory?)
 
