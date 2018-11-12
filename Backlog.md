@@ -2,6 +2,7 @@
 
 ## Mechanics
 
+- [ ] Implement resizing logic so the game can handle different resolutions
 - [x] Add UI for upgrading a tower
 - [ ] Make saw hit per tick, not every frame
 - [x] Implement other cannon versions (mutations)
