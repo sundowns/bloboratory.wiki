@@ -80,4 +80,5 @@
 - [ ] Allow the user to dictate the wave they receive from the crucible
 - [ ] Add audio for DoT/mutation effects (fire sizzle, lightning zap?)
 - [ ] Add poison mutator (effect, lookups, art, audio)
+- [ ] Extrapolate enemy position for tower target rotation tween
 - [ ] Add desk fan tower?
