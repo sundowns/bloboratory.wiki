@@ -15,7 +15,7 @@
 - [x] Prevent placing of towers during the 'enemy phase'
 - [ ] Visualize invalid path during the build phase somehow
 - [x] Add a UI library (nuklear? suit?)
-- [ ] Add a UI panel for currencies (scrap + each mutation)
+- [x] Add a UI panel for currencies (scrap + each mutation)
 - [x] Add a UI 'next round' button that can only be activated in build phase, when optimal path exists
 - [ ] Implement cold/ice mutation attack function
 - [ ] Implement electric mutation attack function
@@ -68,7 +68,6 @@
 - [ ] Create sound for building a tower
 - [ ] Create sound for building a mazing block
 - [ ] Create sound for cannon shooting
-- [ ] Create sound for mob spawning
 - [x] Create sound for mob dieing ($$$ related maybe?)
 - [ ] Create sound for deleting/refunding a tower
 - [x] Create sound for mob taking damage
