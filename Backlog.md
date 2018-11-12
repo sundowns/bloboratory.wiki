@@ -61,6 +61,7 @@
 - [x] Simple terrain tile
 - [ ] Simple wall/boundary tile
 - [ ] Create artwork for crucible (and factory?)
+- [ ] Add symbols/icons for each element
 
 ## Audio
 
