@@ -11,6 +11,10 @@
 - [ ] Add a splash screen with credits
 - [ ] Add crucible structure to be used to control enemy spawns
 - [ ] Add mechanics to unlock new base towers (a factory possibly?)
+- [ ] Implement projectile sprite
+- [ ] Implement goal and spawner sprites
+- [ ] Revisit camera once more
+- [ ] Make UI infinitely prettier
 
 - [x] Add a saw
 - [x] Allow targeting of enemies
