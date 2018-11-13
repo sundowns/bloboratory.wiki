@@ -2,6 +2,7 @@
 
 ## Mechanics
 
+- [ ] Replace random instances of x & y coords with proper vector points.
 - [ ] Implement particle systems effects for debuffs
 - [ ] Visualize invalid path during the build phase somehow
 - [ ] Implement cold/ice mutation attack function
