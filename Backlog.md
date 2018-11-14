@@ -2,6 +2,7 @@
 
 ## Mechanics
 
+- [ ] Change saw audio to use a single 'attacking' sound per saw, rather than having enemies play on-hit sound
 - [ ] Show tower range when in blueprint mode
 - [ ] Devise clever way for sound to be less spammy
 - [ ] Fix bug with round not staying correctly set to ongoing (spawner flashing red & blue)
