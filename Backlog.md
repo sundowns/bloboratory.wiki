@@ -2,12 +2,15 @@
 
 ## Mechanics
 
+- [ ] Show tower range when in blueprint mode
 - [x] Replace random instances of x & y coords with proper vector points.
 - [ ] Implement particle systems effects for debuffs
 - [ ] Implement particle systems effects for projectiles
 - [ ] Visualize invalid path during the build phase somehow
+- [x] Add proper hitboxes to projectiles
+- [x] Implement AoE effects/damage (impacts)
 - [x] Implement cold/ice mutation attack function
-- [ ] Implement electric mutation attack function
+- [x] Implement electric mutation attack function
 - [ ] Add a splash screen with credits
 - [ ] Add crucible structure to be used to control enemy spawns
 - [ ] Add mechanics to unlock new base towers (a factory possibly?)
