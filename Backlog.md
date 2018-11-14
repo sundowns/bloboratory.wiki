@@ -2,6 +2,7 @@
 
 ## Mechanics
 
+- [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
 - [ ] Change saw audio to use a single 'attacking' sound per saw, rather than having enemies play on-hit sound
 - [ ] Show tower range when in blueprint mode
 - [ ] Fix bug with round not staying correctly set to ongoing (spawner flashing red & blue)
