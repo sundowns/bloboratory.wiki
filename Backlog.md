@@ -3,6 +3,10 @@
 ## Mechanics
 
 - [ ] Show tower range when in blueprint mode
+- [ ] Devise clever way for sound to be less spammy
+- [ ] Fix bug with round not staying correctly set to ongoing (spawner flashing red & blue)
+- [ ] Fix nuklear dependency loading issue with .love files
+- [ ] Include mac and linux nuklear binaries so things run on other platforms : )
 - [x] Replace random instances of x & y coords with proper vector points.
 - [ ] Implement particle systems effects for debuffs
 - [ ] Implement particle systems effects for projectiles
