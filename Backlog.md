@@ -74,12 +74,13 @@
 - [ ] Create sprite for spawner
 - [x] Simple terrain tile
 - [ ] Simple wall/boundary tile
-- [ ] Create artwork for crucible (and factory?)
-- [ ] Add symbols/icons for each element
+- [ ] Create artwork for crucible 
+- [ ] Add symbols/icons for each element (just simple shapes maybe?)
+- [ ] Create artwork for factory (late-game/lower priority)
 
 ## Audio
 
-- [ ] Create sound for saw
+- [ ] Create loopable sound for saw whirring/attacking
 - [ ] Create sound for building a tower
 - [ ] Create sound for building a mazing block
 - [ ] Create sound for cannon shooting
