@@ -66,7 +66,7 @@
 - [x] Create sprite for enemy
 - [x] Create sprite for cannon (or anything that fits the rapid-fire archetype)
 - [ ] Create particle effect for the three elements
-- [ ] Create recolours of saw (lightning, cold)
+- [x] Create recolours of saw (lightning, cold)
 - [x] Create recolours of cannon
 - [x] Create mazing block sprite
 - [x] Create different blob enemies for elements
