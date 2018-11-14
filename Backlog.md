@@ -6,7 +6,7 @@
 - [ ] Implement particle systems effects for debuffs
 - [ ] Implement particle systems effects for projectiles
 - [ ] Visualize invalid path during the build phase somehow
-- [ ] Implement cold/ice mutation attack function
+- [x] Implement cold/ice mutation attack function
 - [ ] Implement electric mutation attack function
 - [ ] Add a splash screen with credits
 - [ ] Add crucible structure to be used to control enemy spawns
