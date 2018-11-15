@@ -2,7 +2,7 @@
 
 ## Mechanics
 
-- [ ] Persist impacts so they can visualise explosions/aoe effects
+- [x] Persist impacts so they can visualise explosions/aoe effects
 - [x] Start game with spawn in the top left and goal bottom right
 - [x] Change saw audio to use a single 'attacking' sound per saw, rather than having enemies play on-hit sound
 - [x] Show tower range when in blueprint mode
