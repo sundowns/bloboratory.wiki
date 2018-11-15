@@ -6,7 +6,7 @@
 
 - [ ] Change saw audio to use a single 'attacking' sound per saw, rather than having enemies play on-hit sound
 - [x] Show tower range when in blueprint mode
-- [ ] Fix bug with round not staying correctly set to ongoing (spawner flashing red & blue)
+- [x] Fix bug with round not staying correctly set to ongoing (spawner flashing red & blue)
 - [x] ~Fix nuklear dependency loading issue with .love files~ Need to distribute nuklear.dll with our game
 - [ ] Include mac and linux nuklear binaries so things run on other platforms : )
 - [x] Replace random instances of x & y coords with proper vector points.
