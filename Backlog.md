@@ -2,7 +2,8 @@
 
 ## Mechanics
 
-- [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
+- [ ] Persist impacts so they can visualise explosions/aoe effects
+
 - [ ] Change saw audio to use a single 'attacking' sound per saw, rather than having enemies play on-hit sound
 - [ ] Show tower range when in blueprint mode
 - [ ] Fix bug with round not staying correctly set to ongoing (spawner flashing red & blue)
@@ -17,6 +18,7 @@
 - [x] Implement cold/ice mutation attack function
 - [x] Implement electric mutation attack function
 - [ ] Add a splash screen with credits (Can we use another thread to load our files during?)
+- [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
 - [ ] Add crucible structure to be used to control enemy spawns
 - [ ] Add mechanics to unlock new base towers (a factory possibly?)
 - [ ] Implement projectile sprite
