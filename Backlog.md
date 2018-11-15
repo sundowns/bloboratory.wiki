@@ -3,7 +3,7 @@
 ## Mechanics
 
 - [ ] Persist impacts so they can visualise explosions/aoe effects
-
+- [ ] Start game with spawn in the top left and goal bottom right
 - [ ] Change saw audio to use a single 'attacking' sound per saw, rather than having enemies play on-hit sound
 - [x] Show tower range when in blueprint mode
 - [x] Fix bug with round not staying correctly set to ongoing (spawner flashing red & blue)
