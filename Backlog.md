@@ -4,7 +4,7 @@
 
 - [ ] Persist impacts so they can visualise explosions/aoe effects
 - [x] Start game with spawn in the top left and goal bottom right
-- [ ] Change saw audio to use a single 'attacking' sound per saw, rather than having enemies play on-hit sound
+- [x] Change saw audio to use a single 'attacking' sound per saw, rather than having enemies play on-hit sound
 - [x] Show tower range when in blueprint mode
 - [x] Fix bug with round not staying correctly set to ongoing (spawner flashing red & blue)
 - [x] ~Fix nuklear dependency loading issue with .love files~ Need to distribute nuklear.dll with our game
