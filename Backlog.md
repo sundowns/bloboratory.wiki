@@ -16,7 +16,7 @@
 - [x] Implement AoE effects/damage (impacts)
 - [x] Implement cold/ice mutation attack function
 - [x] Implement electric mutation attack function
-- [ ] Add a splash screen with credits
+- [ ] Add a splash screen with credits (Can we use another thread to load our files during?)
 - [ ] Add crucible structure to be used to control enemy spawns
 - [ ] Add mechanics to unlock new base towers (a factory possibly?)
 - [ ] Implement projectile sprite
