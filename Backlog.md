@@ -11,7 +11,7 @@
 - [x] ~Fix nuklear dependency loading issue with .love files~ Need to distribute nuklear.dll with our game
 - [ ] Include mac and linux nuklear binaries so things run on other platforms : )
 - [x] Replace random instances of x & y coords with proper vector points.
-- [ ] Implement particle systems effects for debuffs
+- [x] Implement particle systems effects for debuffs
 - [ ] Implement particle systems effects for projectiles
 - [ ] Visualize invalid path during the build phase somehow
 - [x] Add proper hitboxes to projectiles
