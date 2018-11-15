@@ -5,7 +5,7 @@
 - [ ] Persist impacts so they can visualise explosions/aoe effects
 
 - [ ] Change saw audio to use a single 'attacking' sound per saw, rather than having enemies play on-hit sound
-- [ ] Show tower range when in blueprint mode
+- [x] Show tower range when in blueprint mode
 - [ ] Fix bug with round not staying correctly set to ongoing (spawner flashing red & blue)
 - [ ] Fix nuklear dependency loading issue with .love files
 - [ ] Include mac and linux nuklear binaries so things run on other platforms : )
