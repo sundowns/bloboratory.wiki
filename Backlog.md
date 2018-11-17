@@ -73,8 +73,8 @@
 - [x] Create recolours of cannon
 - [x] Create mazing block sprite
 - [x] Create different blob enemies for elements
-- [ ] Create sprite for goal (a checkered flag?)
-- [ ] Create sprite for spawner
+- [x] Create sprite for goal (a checkered flag?)
+- [x] Create sprite for spawner
 - [x] Simple terrain tile
 - [ ] Simple wall/boundary tile
 - [ ] Create artwork for crucible 
