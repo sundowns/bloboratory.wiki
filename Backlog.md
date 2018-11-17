@@ -95,6 +95,7 @@
 - [ ] Create sound for building a mazing block
 - [ ] Sounds for upgrading to Fire/Elec/Ice
 - [ ] Create loopable sound for saw whirring/attacking
+- [ ] Sound for not having enough gold/currency
 
 
 ## Stretch Goals
