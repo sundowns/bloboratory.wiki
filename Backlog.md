@@ -4,6 +4,7 @@
 
 - [ ] Add enemy lookahead logic to recolour the cauldron!
 - [ ] Add game speed options during enemy phase
+- [ ] Consider some gentle enemy health scaling
 - [x] Add projectile orientation
 - [x] ~Can we move pathfinding calculation to a separate thread?~ Not needed without moving camera
 - [x] Persist impacts so they can visualise explosions/aoe effects
