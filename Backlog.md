@@ -2,6 +2,7 @@
 
 ## Mechanics
 
+- [ ] Add enemy lookahead logic to recolour the cauldron!
 - [ ] Add game speed options during enemy phase
 - [x] Add projectile orientation
 - [x] ~Can we move pathfinding calculation to a separate thread?~ Not needed without moving camera
