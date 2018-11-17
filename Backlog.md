@@ -83,9 +83,8 @@
 
 ## Audio
 
-- [ ] Create loopable sound for saw whirring/attacking
+
 - [ ] Create sound for building a tower
-- [ ] Create sound for building a mazing block
 - [ ] Create sound for cannon shooting
 - [x] Create sound for mob dieing ($$$ related maybe?)
 - [ ] Create sound for deleting/refunding a tower
@@ -93,6 +92,10 @@
 - [ ] Create some backing BEATS
 - [ ] Create a sound for starting a new round
 - [ ] Create a sound for enemy leaking
+- [ ] Create sound for building a mazing block
+- [ ] Sounds for upgrading to Fire/Elec/Ice
+- [ ] Create loopable sound for saw whirring/attacking
+
 
 ## Stretch Goals
 - [ ] Allow the user to dictate the wave they receive from the crucible
