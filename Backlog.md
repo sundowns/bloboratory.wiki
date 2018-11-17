@@ -3,8 +3,8 @@
 ## Mechanics
 
 - [ ] Add game speed options during enemy phase
-- [ ] Add projectile orientation
-- [ ] Can we move pathfinding calculation to a separate thread?
+- [x] Add projectile orientation
+- [x] ~Can we move pathfinding calculation to a separate thread?~ Not needed without moving camera
 - [x] Persist impacts so they can visualise explosions/aoe effects
 - [x] Start game with spawn in the top left and goal bottom right
 - [x] Change saw audio to use a single 'attacking' sound per saw, rather than having enemies play on-hit sound
@@ -14,19 +14,18 @@
 - [x] Include mac and linux nuklear binaries so things run on other platforms : )
 - [x] Replace random instances of x & y coords with proper vector points.
 - [x] Implement particle systems effects for debuffs
-- [ ] Implement particle systems effects for projectiles
-- [ ] Visualize invalid path during the build phase somehow
+- [x] ~Implement particle systems effects for projectiles~ Not needed atm
+- [ ] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
 - [x] Add proper hitboxes to projectiles
 - [x] Implement AoE effects/damage (impacts)
 - [x] Implement cold/ice mutation attack function
 - [x] Implement electric mutation attack function
 - [ ] Add a splash screen with credits (Can we use another thread to load our files during?)
 - [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
-- [ ] Add crucible structure to be used to control enemy spawns
 - [ ] Add mechanics to unlock new base towers (a factory possibly?)
-- [ ] Implement projectile sprite
+- [x] Implement projectile sprite
 - [x] Implement goal and spawner sprites
-- [ ] Revisit camera once more
+- [x] Revisit camera once more
 - [ ] Make UI infinitely prettier
 
 - [x] Add a saw
