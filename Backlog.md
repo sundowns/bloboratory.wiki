@@ -2,6 +2,8 @@
 
 ## Mechanics
 
+- [ ] Add game speed options during enemy phase
+- [ ] Add projectile orientation
 - [ ] Can we move pathfinding calculation to a separate thread?
 - [x] Persist impacts so they can visualise explosions/aoe effects
 - [x] Start game with spawn in the top left and goal bottom right
@@ -23,7 +25,7 @@
 - [ ] Add crucible structure to be used to control enemy spawns
 - [ ] Add mechanics to unlock new base towers (a factory possibly?)
 - [ ] Implement projectile sprite
-- [ ] Implement goal and spawner sprites
+- [x] Implement goal and spawner sprites
 - [ ] Revisit camera once more
 - [ ] Make UI infinitely prettier
 
