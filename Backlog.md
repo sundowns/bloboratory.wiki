@@ -86,16 +86,16 @@
 ## Audio
 
 
-- [ ] Create sound for building a tower
+- [x] Create sound for building a tower
 - [ ] Create sound for cannon shooting
 - [x] Create sound for mob dieing ($$$ related maybe?)
-- [ ] Create sound for deleting/refunding a tower
+- [x] Create sound for deleting/refunding a tower
 - [x] Create sound for mob taking damage
-- [ ] Create some backing BEATS
-- [ ] Create a sound for starting a new round
+- [x] Create some backing BEATS
+- [x] Create a sound for starting a new round
 - [ ] Create a sound for enemy leaking
-- [ ] Create sound for building a mazing block
-- [ ] Sounds for upgrading to Fire/Elec/Ice
+- [x] Create sound for building a mazing block
+- [x] Sounds for upgrading to Fire/Elec/Ice
 - [ ] Create loopable sound for saw whirring/attacking
 - [ ] Sound for not having enough gold/currency
 
