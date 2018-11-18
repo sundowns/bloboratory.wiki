@@ -3,7 +3,7 @@
 ## Mechanics
 
 
-- [ ] Reset timers on new round 
+- [x] Reset timers on new round 
 - [ ] Add enemy lookahead logic to recolour the cauldron!
 - [ ] Add game speed options during enemy phase
 - [ ] Consider some gentle enemy health scaling (extend roundManager)
