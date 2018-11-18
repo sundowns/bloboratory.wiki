@@ -109,8 +109,8 @@
 
 
 ## Stretch Goals
-- [ ] Allow the user to dictate the wave they receive from the crucible
-- [ ] Add audio for DoT/mutation effects (fire sizzle, lightning zap?)
+- [x] Allow the user to dictate the wave they receive from the crucible
+- [x] ~Add audio for DoT/mutation effects (fire sizzle, lightning zap?)~ nah too spammy
 - [ ] Add poison mutator (effect, lookups, art, audio)
 - [x] Extrapolate enemy position for tower target rotation tween
-- [ ] Add desk fan tower?
+- [ ] Add desk fan tower? Flamethrower/pure element tower instead?
