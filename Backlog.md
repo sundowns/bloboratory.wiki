@@ -5,10 +5,15 @@
 
 - [ ] Visualise costs of towers/upgrades on the UI
 - [ ] Add a disabled state to various upgrade/build buttons
-- [x] Reset timers on new round 
 - [ ] Scale enemy size based on max health
-- [x] Add enemy lookahead logic to recolour the cauldron!
 - [ ] Add game speed options during enemy phase
+- [ ] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
+- [ ] Add a splash screen with credits (Can we use another thread to load our files during?)
+- [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
+- [ ] Add mechanics to unlock new base towers (a factory possibly?)
+- [ ] Make UI infinitely prettier
+- [x] Reset timers on new round 
+- [x] Add enemy lookahead logic to recolour the cauldron!
 - [x] Consider some gentle enemy health scaling (extend roundManager)
 - [x] Add projectile orientation
 - [x] ~Can we move pathfinding calculation to a separate thread?~ Not needed without moving camera
@@ -22,19 +27,13 @@
 - [x] Replace random instances of x & y coords with proper vector points.
 - [x] Implement particle systems effects for debuffs
 - [x] ~Implement particle systems effects for projectiles~ Not needed atm
-- [ ] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
 - [x] Add proper hitboxes to projectiles
 - [x] Implement AoE effects/damage (impacts)
 - [x] Implement cold/ice mutation attack function
 - [x] Implement electric mutation attack function
-- [ ] Add a splash screen with credits (Can we use another thread to load our files during?)
-- [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
-- [ ] Add mechanics to unlock new base towers (a factory possibly?)
 - [x] Implement projectile sprite
 - [x] Implement goal and spawner sprites
 - [x] Revisit camera once more
-- [ ] Make UI infinitely prettier
-
 - [x] Add a saw
 - [x] Allow targeting of enemies
 - [x] Add a spudgun
@@ -85,7 +84,7 @@
 - [x] Create sprite for spawner
 - [x] Simple terrain tile
 - [ ] Simple wall/boundary tile
-- [ ] Create artwork for crucible 
+- [x] Create artwork for crucible 
 - [ ] Add symbols/icons for each element (just simple shapes maybe?)
 - [ ] Create artwork for factory (late-game/lower priority)
 
@@ -93,7 +92,7 @@
 
 
 - [x] Create sound for building a tower
-- [ ] Create sound for cannon shooting
+- [x] Create sound for cannon shooting
 - [x] Create sound for mob dieing ($$$ related maybe?)
 - [x] Create sound for deleting/refunding a tower
 - [x] Create sound for mob taking damage
@@ -102,8 +101,8 @@
 - [ ] Create a sound for enemy leaking
 - [x] Create sound for building a mazing block
 - [x] Sounds for upgrading to Fire/Elec/Ice
-- [ ] Create loopable sound for saw whirring/attacking
-- [ ] Sound for not having enough gold/currency
+- [x] Create loopable sound for saw whirring/attacking
+- [x] Sound for not having enough gold/currency
 
 
 ## Stretch Goals
