@@ -2,7 +2,7 @@
 
 ## Mechanics
 
-
+- [ ] Address issue with projectile spawn displacement when rotated
 - [ ] Auto-select a structure when it is placed (unless using shift multi-place stuff)
 - [ ] Add crazy laser tower
 - [ ] Make selected towers show their range/hitbox
@@ -112,5 +112,5 @@
 - [ ] Allow the user to dictate the wave they receive from the crucible
 - [ ] Add audio for DoT/mutation effects (fire sizzle, lightning zap?)
 - [ ] Add poison mutator (effect, lookups, art, audio)
-- [ ] Extrapolate enemy position for tower target rotation tween
+- [x] Extrapolate enemy position for tower target rotation tween
 - [ ] Add desk fan tower?
