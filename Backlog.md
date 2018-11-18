@@ -3,9 +3,10 @@
 ## Mechanics
 
 
+- [ ] Add a disabled state to various upgrade/build buttons
 - [x] Reset timers on new round 
 - [ ] Scale enemy size based on max health
-- [ ] Add enemy lookahead logic to recolour the cauldron!
+- [x] Add enemy lookahead logic to recolour the cauldron!
 - [ ] Add game speed options during enemy phase
 - [x] Consider some gentle enemy health scaling (extend roundManager)
 - [x] Add projectile orientation
