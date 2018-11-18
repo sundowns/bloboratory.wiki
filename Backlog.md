@@ -3,6 +3,7 @@
 ## Mechanics
 
 
+- [ ] Visualise costs of towers/upgrades on the UI
 - [ ] Add a disabled state to various upgrade/build buttons
 - [x] Reset timers on new round 
 - [ ] Scale enemy size based on max health
