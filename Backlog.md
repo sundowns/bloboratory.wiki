@@ -2,6 +2,7 @@
 
 ## Mechanics
 
+- [ ] Address issue with cannons not playing sound correctly
 - [ ] Address issue with projectile spawn displacement when rotated
 - [ ] Auto-select a structure when it is placed (unless using shift multi-place stuff)
 - [ ] Add crazy laser tower
@@ -112,5 +113,7 @@
 - [x] Allow the user to dictate the wave they receive from the crucible
 - [x] ~Add audio for DoT/mutation effects (fire sizzle, lightning zap?)~ nah too spammy
 - [ ] Add poison mutator (effect, lookups, art, audio)
+- [ ] Add scrap mutator (outlet for excess scrap scaled for late game)
+- [ ] Add concept of recipes for crucible
 - [x] Extrapolate enemy position for tower target rotation tween
 - [ ] Add desk fan tower? Flamethrower/pure element tower instead?
