@@ -12,6 +12,7 @@
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Scale enemy size based on max health
 - [ ] Add game speed options during enemy phase
+- [ ] Holding shift allows multiple placements
 - [ ] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
 - [ ] Add a splash screen with credits (Can we use another thread to load our files during?)
 - [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
