@@ -120,6 +120,7 @@
 - [x] ~Add audio for DoT/mutation effects (fire sizzle, lightning zap?)~ nah too spammy
 - [ ] Add poison mutator (effect, lookups, art, audio)
 - [ ] Add scrap mutator (outlet for excess scrap scaled for late game)
+- [ ] Add concept of armor, change lightning mutator to reduce armor perhaps?
 - [ ] Add concept of recipes for crucible
 - [x] Extrapolate enemy position for tower target rotation tween
 - [ ] Add desk fan tower? Flamethrower/pure element tower instead?
