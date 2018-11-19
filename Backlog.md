@@ -2,7 +2,8 @@
 
 ## Mechanics
 
-- [ ] Address issue with cannons not playing sound correctly
+- [ ] Tooltips, tooltips, tooltips
+- [ ] Make projectiles continue existing after target enemy dies (???)
 - [ ] Address issue with projectile spawn displacement when rotated
 - [ ] Auto-select a structure when it is placed (unless using shift multi-place stuff)
 - [ ] Add crazy laser tower
@@ -75,11 +76,17 @@
 
 ## Art
 
+- [ ] Bottom of UI background
+- [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
+- [ ] UI Button artwork
+- [ ] Simple wall/boundary tile
+- [ ] Add symbols/icons for each element (just simple shapes maybe?)
+- [ ] Create particle effect for the three elements
+- [ ] Create artwork for factory (late-game/lower priority)
 - [x] Create sprite for base saw
 - [x] Create sprite for fire saw
 - [x] Create sprite for enemy
 - [x] Create sprite for cannon (or anything that fits the rapid-fire archetype)
-- [ ] Create particle effect for the three elements
 - [x] Create recolours of saw (lightning, cold)
 - [x] Create recolours of cannon
 - [x] Create mazing block sprite
@@ -87,10 +94,8 @@
 - [x] Create sprite for goal (a checkered flag?)
 - [x] Create sprite for spawner
 - [x] Simple terrain tile
-- [ ] Simple wall/boundary tile
 - [x] Create artwork for crucible 
-- [ ] Add symbols/icons for each element (just simple shapes maybe?)
-- [ ] Create artwork for factory (late-game/lower priority)
+
 
 ## Audio
 
