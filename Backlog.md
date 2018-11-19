@@ -103,7 +103,7 @@
 - [x] Create some backing BEATS
 - [x] Create a sound for starting a new round
 - [ ] Create a sound for enemy leaking (recorded not isolated)
-- [ ] Create a sound for attempting to start a round with nothing selected in the crucible
+- [ ] Create a sound for attempting to start a round with nothing selected in the crucible (car engine starting?)
 - [x] Create sound for building a mazing block
 - [x] Sounds for upgrading to Fire/Elec/Ice
 - [x] Create loopable sound for saw whirring/attacking
