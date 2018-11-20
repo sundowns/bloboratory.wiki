@@ -8,7 +8,7 @@
 - [ ] Address issue with projectile spawn displacement when rotated
 - [x] Auto-select a structure when it is placed (unless using shift multi-place stuff)
 - [ ] Add crazy laser tower
-- [ ] Make selected towers show their range/hitbox
+- [x] Make selected towers show their range/hitbox
 - [ ] Visualise costs of towers/upgrades on the UI
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Scale enemy size based on max health
