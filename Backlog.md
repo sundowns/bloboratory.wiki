@@ -2,12 +2,13 @@
 
 ## Mechanics
 
-- [ ] spice up font for increased visibility
+- [ ] Use new particle sprites
+- [x] spice up font for increased visibility
 - [ ] Tooltips, tooltips, tooltips
 - [ ] Make projectiles continue existing after target enemy dies (???)
 - [x] Address issue with projectile spawn displacement when rotated
 - [x] Auto-select a structure when it is placed (unless using shift multi-place stuff)
-- [ ] Add keybind indicator (1-9) over the top of towers in the UI
+- [x] Add keybind indicator (1-9) over the top of towers in the UI
 - [ ] Add crazy laser tower
 - [x] Make selected towers show their range/hitbox
 - [ ] Visualise costs of towers/upgrades on the UI
