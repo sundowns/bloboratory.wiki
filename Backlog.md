@@ -2,6 +2,7 @@
 
 ## Mechanics
 
+- [ ] spice up font for increased visibility
 - [ ] Tooltips, tooltips, tooltips
 - [ ] Make projectiles continue existing after target enemy dies (???)
 - [ ] Address issue with projectile spawn displacement when rotated
