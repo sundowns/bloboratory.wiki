@@ -3,24 +3,24 @@
 ## Mechanics
 
 - [ ] Use new particle sprites
-- [x] spice up font for increased visibility
 - [ ] Tooltips, tooltips, tooltips
 - [ ] Make projectiles continue existing after target enemy dies (???)
-- [x] Address issue with projectile spawn displacement when rotated
-- [x] Auto-select a structure when it is placed (unless using shift multi-place stuff)
-- [x] Add keybind indicator (1-9) over the top of towers in the UI
 - [ ] Add crazy laser tower
-- [x] Make selected towers show their range/hitbox
 - [ ] Visualise costs of towers/upgrades on the UI
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Scale enemy size based on max health
 - [ ] Add game speed options during enemy phase
-- [x] Holding shift allows multiple placements
 - [ ] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
 - [ ] Add a splash screen with credits (Can we use another thread to load our files during?)
 - [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
 - [ ] Add mechanics to unlock new base towers (a factory possibly?)
 - [ ] Make UI infinitely prettier
+- [x] Holding shift allows multiple placements
+- [x] Make selected towers show their range/hitbox
+- [x] spice up font for increased visibility
+- [x] Address issue with projectile spawn displacement when rotated
+- [x] Auto-select a structure when it is placed (unless using shift multi-place stuff)
+- [x] Add keybind indicator (1-9) over the top of towers in the UI
 - [x] Reset timers on new round 
 - [x] Add enemy lookahead logic to recolour the cauldron!
 - [x] Consider some gentle enemy health scaling (extend roundManager)
