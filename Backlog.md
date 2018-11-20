@@ -6,14 +6,14 @@
 - [ ] Tooltips, tooltips, tooltips
 - [ ] Make projectiles continue existing after target enemy dies (???)
 - [ ] Address issue with projectile spawn displacement when rotated
-- [ ] Auto-select a structure when it is placed (unless using shift multi-place stuff)
+- [x] Auto-select a structure when it is placed (unless using shift multi-place stuff)
 - [ ] Add crazy laser tower
 - [ ] Make selected towers show their range/hitbox
 - [ ] Visualise costs of towers/upgrades on the UI
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Scale enemy size based on max health
 - [ ] Add game speed options during enemy phase
-- [ ] Holding shift allows multiple placements
+- [x] Holding shift allows multiple placements
 - [ ] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
 - [ ] Add a splash screen with credits (Can we use another thread to load our files during?)
 - [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
