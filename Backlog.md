@@ -5,7 +5,7 @@
 - [ ] spice up font for increased visibility
 - [ ] Tooltips, tooltips, tooltips
 - [ ] Make projectiles continue existing after target enemy dies (???)
-- [ ] Address issue with projectile spawn displacement when rotated
+- [x] Address issue with projectile spawn displacement when rotated
 - [x] Auto-select a structure when it is placed (unless using shift multi-place stuff)
 - [ ] Add keybind indicator (1-9) over the top of towers in the UI
 - [ ] Add crazy laser tower
