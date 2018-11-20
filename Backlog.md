@@ -83,8 +83,8 @@
 - [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
 - [ ] UI Button artwork
 - [ ] Simple wall/boundary tile
-- [ ] Add symbols/icons for each element (just simple shapes maybe?)
-- [ ] Create particle effect for the three elements
+- [x] Add symbols/icons for each element (just simple shapes maybe?)
+- [x] Create particle effect for the three elements
 - [ ] Create artwork for factory (late-game/lower priority)
 - [x] Create sprite for base saw
 - [x] Create sprite for fire saw
