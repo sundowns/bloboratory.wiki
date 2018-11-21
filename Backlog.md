@@ -2,8 +2,8 @@
 
 ## Mechanics
 ### Required for a beta test:
-- [ ] add a player lives pool. If it hits 0, game over.
-- [ ] add a victory condition for surviving 20 rounds.
+- [x] add a player lives pool. If it hits 0, game over.
+- [x] add a victory condition for surviving 20 rounds.
 - [ ] add a boss wave every 5 rounds (locked crucible, 1 slot occupied for every 5 rounds)
 - [ ] Use new particle sprites
 - [ ] Visualise costs of towers/upgrades on the UI
