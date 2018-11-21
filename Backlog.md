@@ -8,7 +8,7 @@
 - [x] Use new particle sprites
 - [ ] Visualise costs of towers/upgrades on the UI
 - [x] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
-- [ ] Implement stats lookup table for tower combinations.
+- [x] Implement stats lookup table for tower combinations.
 
 ### Not required for beta testing
 
