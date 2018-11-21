@@ -1,8 +1,9 @@
 # Grim Gamers TODO
 
 ## Mechanics
-
-- [ ] add an end condition/state
+- [ ] add a player lives pool. If it hits 0, game over.
+- [ ] add a victory condition for surviving 20 rounds.
+- [ ] add a boss wave every 5 rounds (locked crucible, 1 slot occupied for every 5 rounds)
 - [ ] Use new particle sprites
 - [ ] Tooltips, tooltips, tooltips
 - [ ] Make projectiles continue existing after target enemy dies (???)
