@@ -9,6 +9,8 @@
 - [ ] Visualise costs of towers/upgrades on the UI
 - [ ] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
 
+### Not required for beta testing
+
 - [ ] Tooltips, tooltips, tooltips
 - [ ] Make projectiles continue existing after target enemy dies (???)
 - [ ] Add crazy laser tower
