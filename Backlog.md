@@ -1,18 +1,20 @@
 # Grim Gamers TODO
 
 ## Mechanics
+### Required for a beta test:
 - [ ] add a player lives pool. If it hits 0, game over.
 - [ ] add a victory condition for surviving 20 rounds.
 - [ ] add a boss wave every 5 rounds (locked crucible, 1 slot occupied for every 5 rounds)
 - [ ] Use new particle sprites
+- [ ] Visualise costs of towers/upgrades on the UI
+- [ ] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
+
 - [ ] Tooltips, tooltips, tooltips
 - [ ] Make projectiles continue existing after target enemy dies (???)
 - [ ] Add crazy laser tower
-- [ ] Visualise costs of towers/upgrades on the UI
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Scale enemy size based on max health
 - [ ] Add game speed options during enemy phase
-- [ ] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
 - [ ] Add a splash screen with credits (Can we use another thread to load our files during?)
 - [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
 - [ ] Add mechanics to unlock new base towers (a factory possibly?)
