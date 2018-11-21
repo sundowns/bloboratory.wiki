@@ -2,6 +2,7 @@
 
 ## Mechanics
 
+- [ ] add an end condition/state
 - [ ] Use new particle sprites
 - [ ] Tooltips, tooltips, tooltips
 - [ ] Make projectiles continue existing after target enemy dies (???)
