@@ -87,6 +87,7 @@
 ## Art
 
 - [ ] Bottom of UI background
+- [ ] Create sprite/animation for enemy
 - [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
 - [ ] UI Button artwork
 - [ ] Simple wall/boundary tile
