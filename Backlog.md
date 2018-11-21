@@ -7,7 +7,7 @@
 - [ ] add a boss wave every 5 rounds (locked crucible, 1 slot occupied for every 5 rounds)
 - [x] Use new particle sprites
 - [ ] Visualise costs of towers/upgrades on the UI
-- [ ] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
+- [x] Visualize invalid path during the build phase somehow. Track last placed building and highlight it??
 
 ### Not required for beta testing
 
