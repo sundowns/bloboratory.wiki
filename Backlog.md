@@ -1,26 +1,32 @@
 # Grim Gamers TODO
 
 ## Mechanics
-### Required for a complete game:
+
+### Immediately required for playtesting
 - [ ] prevent full screen and force 16:9
 - [ ] move grid upwards so crucible doesnt overlap
 - [ ] add a boss wave every 5 rounds (locked crucible, 1 slot occupied for every 5 rounds)
 - [ ] Prevent boss mobs from appearing in crucible picker menu
 - [ ] Implement new start button
 
-### Nice/Juiciness
-
-- [ ] Add crazy laser tower
+### Required for a complete game:
+- [ ] Add crazy laser tower (beta testable without)
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Add game speed options during enemy phase
 - [ ] Use icons to visualise currency gains
 - [ ] Tighten up currency UI in the top right
 - [ ] Add a splash screen with credits (LOVE splashscreen?) (Can we use another thread to load our files during?)
+
+### Nice/Juiciness
+
 - [ ] Add icons to cost tooltips for tower purchases/upgrades
 - [ ] Make projectiles continue existing after target enemy dies (???)
 - [ ] Scale enemy size based on max health
 
 ## Art
+
+### Immediately required for playtesting
+Nothing!
 
 ### Required for a complete game
 - [ ] Create art/animation for aoe impacts for each element
@@ -32,6 +38,8 @@
 - [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
 
 ## Audio
+
+### Nice/Juiciness
 - [ ] Create a sound for enemy leaking (recorded not isolated)
 - [ ] Create a sound for attempting to start a round with nothing selected in the crucible (car engine starting?)
 
