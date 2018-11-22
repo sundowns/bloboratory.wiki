@@ -2,6 +2,7 @@
 
 ## Mechanics
 ### Required for a beta test:
+- [ ] prevent full screen and force 16:9
 - [x] add a player lives pool. If it hits 0, game over.
 - [x] add a victory condition for surviving 20 rounds.
 - [ ] add a boss wave every 5 rounds (locked crucible, 1 slot occupied for every 5 rounds)
