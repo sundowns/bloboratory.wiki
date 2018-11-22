@@ -23,6 +23,7 @@
 - [ ] Add game speed options during enemy phase
 - [ ] Add a splash screen with credits (Can we use another thread to load our files during?)
 - [ ] Make UI infinitely prettier
+- [ ] Use icons to visualise currency gains
 - [x] Holding shift allows multiple placements
 - [x] Make selected towers show their range/hitbox
 - [x] spice up font for increased visibility
