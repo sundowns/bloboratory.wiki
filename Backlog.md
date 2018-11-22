@@ -31,7 +31,7 @@ Nothing!
 ### Required for a complete game
 - [ ] Create art/animation for aoe impacts for each element
 - [ ] A new laser tower!
-- [ ] Bottom of UI background
+- [x] Bottom of UI background
 - [ ] UI Button artwork
 
 ### Nice/Juiciness
