@@ -35,7 +35,10 @@ Nothing!
 - [ ] UI Button artwork
 
 ### Nice/Juiciness
+- [ ] Splashscreen art!
 - [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
+- [ ] Base cannon impact animation
+- [ ] Saw on-hit animation (lil slash)
 
 ## Audio
 
