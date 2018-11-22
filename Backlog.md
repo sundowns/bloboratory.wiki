@@ -3,11 +3,11 @@
 ## Mechanics
 
 ### Immediately required for playtesting
-- [ ] prevent full screen and force 16:9
-- [ ] move grid upwards so crucible doesnt overlap
+- [x] prevent full screen and force 16:9
+- [x] move grid upwards so crucible doesnt overlap
 - [ ] add a boss wave every 5 rounds (locked crucible, 1 slot occupied for every 5 rounds)
 - [ ] Prevent boss mobs from appearing in crucible picker menu
-- [ ] Implement new start button
+- [x] Implement new start button
 
 ### Required for a complete game:
 - [ ] Add crazy laser tower (beta testable without)
