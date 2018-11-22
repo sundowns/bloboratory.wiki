@@ -42,8 +42,14 @@ Nothing!
 
 ## Audio
 
+### Immediately required for playtesting
+Nothing!
+
+### Required for a complete game
+- [ ] Create a sound for enemy leaking 
+- [ ] New sound for electric upgrade
+
 ### Nice/Juiciness
-- [ ] Create a sound for enemy leaking (recorded not isolated)
 - [ ] Create a sound for attempting to start a round with nothing selected in the crucible (car engine starting?)
 
 -------------------
