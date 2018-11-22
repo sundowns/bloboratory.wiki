@@ -16,13 +16,12 @@
 - [ ] Visualise costs of towers/upgrades on the UI
 - [ ] Tooltips, tooltips, tooltips
 - [ ] Make projectiles continue existing after target enemy dies (???)
+- [ ] Implement new start button
 - [ ] Add crazy laser tower
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Scale enemy size based on max health
 - [ ] Add game speed options during enemy phase
 - [ ] Add a splash screen with credits (Can we use another thread to load our files during?)
-- [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
-- [ ] Add mechanics to unlock new base towers (a factory possibly?)
 - [ ] Make UI infinitely prettier
 - [x] Holding shift allows multiple placements
 - [x] Make selected towers show their range/hitbox
@@ -138,3 +137,5 @@
 - [ ] Add concept of recipes for crucible
 - [x] Extrapolate enemy position for tower target rotation tween
 - [ ] Add desk fan tower? Flamethrower/pure element tower instead?
+- [ ] - [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
+- [ ] Add mechanics to unlock new base towers (a factory possibly?)
