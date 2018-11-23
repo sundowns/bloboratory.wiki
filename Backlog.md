@@ -21,6 +21,7 @@
 
 ### Nice/Juiciness
 
+- [ ] Update last structure invalid path highlighting to keep track of the structure that made the path invalid rather than updating for each new one placed.
 - [ ] Add icons to cost tooltips for tower purchases/upgrades
 - [ ] Make projectiles continue existing after target enemy dies (???)
 - [ ] Scale enemy size based on max health
