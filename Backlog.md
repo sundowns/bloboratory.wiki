@@ -10,7 +10,9 @@
 - [x] Implement new start button
 
 ### Required for a complete game:
-- [ ] Add crazy laser tower (beta testable without)
+- [x] Add crazy laser tower (beta testable without)
+- [ ] Add ability to rotate towers (laser in particular)
+- [ ] Visualise laser tower's attack.
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Add game speed options during enemy phase
 - [ ] Use icons to visualise currency gains
