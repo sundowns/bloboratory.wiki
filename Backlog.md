@@ -5,8 +5,8 @@
 ### Immediately required for playtesting
 - [x] prevent full screen and force 16:9
 - [x] move grid upwards so crucible doesnt overlap
-- [ ] add a boss wave every 5 rounds (locked crucible, 1 slot occupied for every 5 rounds)
-- [ ] Prevent boss mobs from appearing in crucible picker menu
+- [x] add a boss wave every 5 rounds (locked crucible, 1 slot occupied for every 5 rounds)
+- [x] Prevent boss mobs from appearing in crucible picker menu
 - [x] Implement new start button
 
 ### Required for a complete game:
@@ -38,9 +38,9 @@ Nothing!
 
 ### Nice/Juiciness
 - [ ] Splashscreen art!
-- [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
 - [ ] Base cannon impact animation
 - [ ] Saw on-hit animation (lil slash)
+- [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
 
 ## Audio
 
