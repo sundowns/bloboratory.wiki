@@ -25,6 +25,7 @@
 - [ ] Add icons to cost tooltips for tower purchases/upgrades
 - [ ] Make projectiles continue existing after target enemy dies (???)
 - [ ] Scale enemy size based on max health
+- [ ] Juicy lighting perhaps (https://github.com/matiasah/shadows/wiki)
 
 ## Art
 
