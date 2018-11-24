@@ -50,6 +50,7 @@ Nothing!
 Nothing!
 
 ### Required for a complete game
+- [ ] Laserbeam sfx
 - [x] Create a sound for enemy leaking 
 - [x] New sound for electric upgrade
 
