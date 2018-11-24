@@ -16,7 +16,7 @@
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Add game speed options during enemy phase
 - [ ] Use icons to visualise currency gains
-- [ ] Tighten up currency UI in the top right
+- [x] Tighten up currency UI in the top right
 - [ ] Add a splash screen with credits (LOVE splashscreen?) (Can we use another thread to load our files during?)
 
 ### Nice/Juiciness
