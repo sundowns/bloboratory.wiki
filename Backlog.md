@@ -11,7 +11,8 @@
 
 ### Required for a complete game:
 - [x] Add crazy laser tower (beta testable without)
-- [ ] Add ability to rotate towers (laser in particular)
+- [x] Add ability to rotate towers (laser in particular)
+- [ ] Properly visualise lasers hitbox for blueprints
 - [ ] Visualise laser tower's attack.
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Add game speed options during enemy phase
