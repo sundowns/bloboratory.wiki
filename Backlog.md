@@ -10,6 +10,7 @@
 - [x] Implement new start button
 
 ### Required for a complete game:
+- [ ] Fix issue with laser tower firing in quick succession
 - [x] Add crazy laser tower (beta testable without)
 - [x] Add ability to rotate towers (laser in particular)
 - [x] Properly visualise lasers hitbox for blueprints
