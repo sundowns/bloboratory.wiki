@@ -14,6 +14,7 @@
 
 ### Nice/Juiciness
 
+- [ ] allow rotation of laser blueprint
 - [ ] A fourth tower????
 - [ ] Juicy laser tower attack animation
 - [ ] Update last structure invalid path highlighting to keep track of the structure that made the path invalid rather than updating for each new one placed.
