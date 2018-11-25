@@ -2,24 +2,11 @@
 
 ## Mechanics
 
-### Immediately required for playtesting
-- [x] prevent full screen and force 16:9
-- [x] move grid upwards so crucible doesnt overlap
-- [x] add a boss wave every 5 rounds (locked crucible, 1 slot occupied for every 5 rounds)
-- [x] Prevent boss mobs from appearing in crucible picker menu
-- [x] Implement new start button
-
 ### Required for a complete game:
-- [x] Fix issue with laser tower firing in quick succession
-- [x] Add crazy laser tower (beta testable without)
-- [x] Add ability to rotate towers (laser in particular)
-- [x] Properly visualise lasers hitbox for blueprints
+
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Add game speed options during enemy phase
-- [x] Investigate inconsistency with blueprint placement & actual placed tower position
-- [x] Use icons to visualise currency gains
-- [x] Tighten up currency UI in the top right
-- [x] Add a splash screen with credits (LOVE splashscreen?) ~(Can we use another thread to load our files during?)~
+
 - [ ] Show hotkeys for upgrades, refunds and rotation
 - [ ] Add some way to "fill all remaining slots" with an enemy. MUCH needed quality of life
 
@@ -39,13 +26,14 @@ Nothing!
 
 ### Required for a complete game
 - [ ] Create art/animation for aoe impacts for each element
-- [x] A new laser tower!
+- [ ] Update laser tower art to point in a direction, not omni-directional
 - [x] Bottom of UI background
 - [x] UI Button artwork
 
 ### Nice/Juiciness
-- [ ] Splashscreen art!
-- [ ] Base cannon impact animation
+- [ ] Another tower!
+- [ ] Another piece of enemy art
+- [ ] Splashscreen art! (Love Logo + our names?)
 - [ ] Saw on-hit animation (lil slash)
 - [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
 
@@ -55,7 +43,7 @@ Nothing!
 Nothing!
 
 ### Required for a complete game
-- [ ] Laserbeam sfx
+- [x] Laserbeam sfx
 - [x] Create a sound for enemy leaking 
 - [x] New sound for electric upgrade
 
@@ -72,5 +60,5 @@ Nothing!
 - [ ] Add concept of armor, change lightning mutator to reduce armor perhaps?
 - [ ] Add concept of recipes for crucible
 - [ ] Add desk fan tower? Flamethrower/pure element tower instead?
-- [ ] - [ ] Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?
+- [x] ~Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?~ Fuck that
 - [ ] Add mechanics to unlock new base towers (a factory possibly?)
