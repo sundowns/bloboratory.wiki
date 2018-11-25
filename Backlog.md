@@ -10,11 +10,11 @@
 - [x] Implement new start button
 
 ### Required for a complete game:
-- [ ] Fix issue with laser tower firing in quick succession
+- [x] Fix issue with laser tower firing in quick succession
 - [x] Add crazy laser tower (beta testable without)
 - [x] Add ability to rotate towers (laser in particular)
 - [x] Properly visualise lasers hitbox for blueprints
-- [ ] Visualise laser tower's attack.
+
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Add game speed options during enemy phase
 - [ ] Investigate inconsistency with blueprint placement & actual placed tower position
@@ -24,6 +24,7 @@
 
 ### Nice/Juiciness
 
+- [ ] Juicy laser tower attack animation
 - [ ] Update last structure invalid path highlighting to keep track of the structure that made the path invalid rather than updating for each new one placed.
 - [ ] Add icons to cost tooltips for tower purchases/upgrades
 - [ ] Make projectiles continue existing after target enemy dies (???)
