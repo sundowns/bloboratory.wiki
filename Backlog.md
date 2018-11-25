@@ -10,10 +10,10 @@
 - [ ] Add some way to "fill all remaining slots" with an enemy. MUCH needed quality of life
 - [ ] Tween the laser tower rotation (once directional art exists)
 - [ ] Better convey the ability to shift-click multi place obstacles/towers!
+- [ ] A text log to convey concepts like needing to add enemies to the crucible + shift-click placement?
 
 ### Nice/Juiciness
 
-- [ ] A text log to convey concepts like needing to add enemies to the crucible + shift-click placement?
 - [ ] Juicy laser tower attack animation
 - [ ] Update last structure invalid path highlighting to keep track of the structure that made the path invalid rather than updating for each new one placed.
 - [ ] Add icons to cost tooltips for tower purchases/upgrades
