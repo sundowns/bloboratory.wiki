@@ -6,10 +6,10 @@
 
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Add game speed options during enemy phase
-
 - [ ] Show hotkeys for upgrades, refunds and rotation
 - [ ] Add some way to "fill all remaining slots" with an enemy. MUCH needed quality of life
 - [ ] Tween the laser tower rotation (once directional art exists)
+- [ ] Better convey the ability to shift-click multi place obstacles/towers!
 
 ### Nice/Juiciness
 
