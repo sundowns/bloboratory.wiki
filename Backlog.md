@@ -24,9 +24,6 @@
 
 ## Art
 
-### Immediately required for playtesting
-Nothing!
-
 ### Required for a complete game
 - [ ] Create art/animation for aoe impacts for each element
 - [ ] Update laser tower art to point in a direction, not omni-directional
@@ -37,13 +34,11 @@ Nothing!
 - [ ] Another tower!
 - [ ] Another piece of enemy art
 - [ ] Splashscreen art! (Love Logo + our names?)
+- [ ] Rotation button image
 - [ ] Saw on-hit animation (lil slash)
 - [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
 
 ## Audio
-
-### Immediately required for playtesting
-Nothing!
 
 ### Required for a complete game
 - [x] Laserbeam sfx
