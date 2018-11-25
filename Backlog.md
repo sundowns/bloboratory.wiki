@@ -14,13 +14,14 @@
 - [x] Add crazy laser tower (beta testable without)
 - [x] Add ability to rotate towers (laser in particular)
 - [x] Properly visualise lasers hitbox for blueprints
-
 - [ ] Add a disabled state to various upgrade/build buttons
 - [ ] Add game speed options during enemy phase
 - [x] Investigate inconsistency with blueprint placement & actual placed tower position
 - [x] Use icons to visualise currency gains
 - [x] Tighten up currency UI in the top right
 - [x] Add a splash screen with credits (LOVE splashscreen?) ~(Can we use another thread to load our files during?)~
+- [ ] Show hotkeys for upgrades, refunds and rotation
+- [ ] Add some way to "fill all remaining slots" with an enemy. MUCH needed quality of life
 
 ### Nice/Juiciness
 
