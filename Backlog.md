@@ -20,7 +20,7 @@
 - [x] Investigate inconsistency with blueprint placement & actual placed tower position
 - [x] Use icons to visualise currency gains
 - [x] Tighten up currency UI in the top right
-- [ ] Add a splash screen with credits (LOVE splashscreen?) (Can we use another thread to load our files during?)
+- [x] Add a splash screen with credits (LOVE splashscreen?) ~(Can we use another thread to load our files during?)~
 
 ### Nice/Juiciness
 
