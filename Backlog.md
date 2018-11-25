@@ -9,6 +9,7 @@
 
 - [ ] Show hotkeys for upgrades, refunds and rotation
 - [ ] Add some way to "fill all remaining slots" with an enemy. MUCH needed quality of life
+- [ ] Tween the laser tower rotation (once directional art exists)
 
 ### Nice/Juiciness
 
