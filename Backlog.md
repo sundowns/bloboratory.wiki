@@ -9,8 +9,8 @@
 - [x] Show hotkeys for upgrades, refunds and rotation
 - [ ] Add some way to "fill all remaining slots" with an enemy. MUCH needed quality of life
 - [ ] Tween the laser tower rotation (once directional art exists)
-- [ ] Better convey the ability to shift-click multi place obstacles/towers!
-- [ ] A text log to convey concepts like needing to add enemies to the crucible + shift-click placement?
+- [x] Better convey the ability to shift-click multi place obstacles/towers!
+- [x] A text log to convey concepts like needing to add enemies to the crucible + shift-click placement?
 
 ### Nice/Juiciness
 
