@@ -4,6 +4,7 @@
 
 ### Required for a complete game:
 
+- [ ] Allow different upgrade costs for different tower types
 - [x] Update to latest version of LOVE
 - [x] Add a disabled state to various upgrade/build buttons
 - [ ] Add game speed options during enemy phase
