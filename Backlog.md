@@ -28,14 +28,12 @@
 ## Art
 
 ### Required for a complete game
-- [ ] Create art/animation for aoe impacts for each element
+- [ ] Recolour impact animation (#3) for each element!
 - [ ] Update laser tower art to point in a direction, not omni-directional
-- [x] Bottom of UI background
-- [x] UI Button artwork
 
 ### Nice/Juiciness
 - [ ] Another tower!
-- [ ] Another piece of enemy art
+- [ ] Another piece of enemy art (final boss????????)
 - [ ] Splashscreen art! (Love Logo + our names?)
 - [ ] Rotation button image
 - [ ] Saw on-hit animation (lil slash)
