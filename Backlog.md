@@ -4,6 +4,7 @@
 
 ### Required for a complete game:
 
+- [ ] Update to latest version of LOVE
 - [x] Add a disabled state to various upgrade/build buttons
 - [ ] Add game speed options during enemy phase
 - [x] Show hotkeys for upgrades, refunds and rotation
