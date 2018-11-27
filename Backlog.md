@@ -29,9 +29,9 @@
 ### Nice/Juiciness
 - [ ] Another tower!
 - [ ] Another piece of enemy art (final boss????????)
-- [ ] Splashscreen art! (Love Logo + our names?)
-- [ ] Rotation button image
-- [ ] Saw on-hit animation (lil slash)
+- [ ] Splashscreen art! (Love Logo + our names?) - Probably don't bother unless its super quick/easy
+- [ ] Rotation button image - Probably don't bother unless its super quick/easy
+- [x] ~Saw on-hit animation (lil slash)~ -Probably don't bother unless its super quick/easy
 - [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
 
 ## Audio
@@ -42,9 +42,9 @@
 - [x] New sound for electric upgrade
 
 ### Nice/Juiciness
-- [ ] Victory tune/sound/music
+- [ ] Boss wave music!
+- [x] Victory tune/sound/music
 - [ ] Defeat tune/sound/music
-- [ ] Create a sound for attempting to start a round with nothing selected in the crucible (car engine starting?)
 
 -------------------
 
