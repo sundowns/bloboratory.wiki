@@ -4,19 +4,13 @@
 
 ### Required for a complete game:
 
+- [ ] Add enemy-blueprint images for large blobs vs normal ones
 - [ ] Allow different upgrade costs for different tower types
-- [x] Update to latest version of LOVE
-- [x] Add a disabled state to various upgrade/build buttons
-- [ ] Add game speed options during enemy phase
-- [x] Show hotkeys for upgrades, refunds and rotation
-- [x] Add some way to "fill all remaining slots" with an enemy. MUCH needed quality of life
-- [x] ~Tween the laser tower rotation (once directional art exists)~ nah shut up
-- [x] Better convey the ability to shift-click multi place obstacles/towers!
-- [x] A text log to convey concepts like needing to add enemies to the crucible + shift-click placement?
 - [ ] Add an 'active/selected' state to buttons for tower blueprints
 
 ### Nice/Juiciness
 
+- [ ] Add game speed options during enemy phase
 - [ ] can we fix the issue with dragging the game on Windows (cap dt per frame?)
 - [x] allow rotation of laser blueprint
 - [ ] A fourth tower????
