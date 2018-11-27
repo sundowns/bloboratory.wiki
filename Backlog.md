@@ -10,7 +10,7 @@
 - [ ] Add game speed options during enemy phase
 - [x] Show hotkeys for upgrades, refunds and rotation
 - [x] Add some way to "fill all remaining slots" with an enemy. MUCH needed quality of life
-- [ ] Tween the laser tower rotation (once directional art exists)
+- [x] ~Tween the laser tower rotation (once directional art exists)~ nah shut up
 - [x] Better convey the ability to shift-click multi place obstacles/towers!
 - [x] A text log to convey concepts like needing to add enemies to the crucible + shift-click placement?
 - [ ] Add an 'active/selected' state to buttons for tower blueprints
