@@ -4,6 +4,7 @@
 
 ### Required for a complete game:
 
+- [ ] Add weenie impact to base cannon? (possibly do no real aoe damage to preserve current balance)
 - [ ] Add enemy-blueprint images for large blobs vs normal ones
 - [ ] Allow different upgrade costs for different tower types
 - [ ] Add an 'active/selected' state to buttons for tower blueprints
