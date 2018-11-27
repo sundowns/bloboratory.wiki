@@ -10,6 +10,7 @@
 
 ### Nice/Juiciness
 
+- [ ] Draw the remaining pieces of the crucible art
 - [ ] Add game speed options during enemy phase
 - [ ] can we fix the issue with dragging the game on Windows (cap dt per frame?)
 - [x] allow rotation of laser blueprint
