@@ -7,6 +7,8 @@
 - [ ] Add enemy-blueprint images for large blobs vs normal ones
 - [ ] Allow different upgrade costs for different tower types
 - [ ] Add an 'active/selected' state to buttons for tower blueprints
+- [ ] Tom to build nuklear on a Mac and include in repo/distributions
+- [ ] Tom to create a proper itch.io page for the game/update readme to present nicely.
 
 ### Nice/Juiciness
 
@@ -14,6 +16,7 @@
 - [ ] Add game speed options during enemy phase
 - [ ] can we fix the issue with dragging the game on Windows (cap dt per frame?)
 - [x] allow rotation of laser blueprint
+- [ ] Final boss mob?
 - [ ] A fourth tower????
 - [ ] Juicy laser tower attack animation
 - [ ] Update last structure invalid path highlighting to keep track of the structure that made the path invalid rather than updating for each new one placed.
