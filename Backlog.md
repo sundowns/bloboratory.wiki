@@ -18,14 +18,13 @@
 - [ ] Update last structure invalid path highlighting to keep track of the structure that made the path invalid rather than updating for each new one placed.
 - [ ] Add icons to cost tooltips for tower purchases/upgrades
 - [ ] Make projectiles continue existing after target enemy dies (???)
-- [x] ~Scale enemy size based on max health~ Reintroduced large blobs instead
 - [ ] Juicy lighting perhaps (https://github.com/matiasah/shadows/wiki)
 
 ## Art
 
 ### Required for a complete game
 - [ ] Recolour impact animation (#3) for each element!
-- [ ] Update laser tower art to point in a direction, not omni-directional
+- [x] Update laser tower art to point in a direction, not omni-directional
 
 ### Nice/Juiciness
 - [ ] Another tower!
