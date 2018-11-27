@@ -27,14 +27,14 @@
 ## Art
 
 ### Required for a complete game
-- [ ] Recolour impact animation (#3) for each element!
+- [x] Recolour impact animation (#3) for each element!
 - [x] Update laser tower art to point in a direction, not omni-directional
 
 ### Nice/Juiciness
 - [ ] Another tower!
 - [ ] Another piece of enemy art (final boss????????)
 - [ ] Splashscreen art! (Love Logo + our names?) - Probably don't bother unless its super quick/easy
-- [ ] Rotation button image - Probably don't bother unless its super quick/easy
+- [x] Rotation button image
 - [x] ~Saw on-hit animation (lil slash)~ -Probably don't bother unless its super quick/easy
 - [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
 
