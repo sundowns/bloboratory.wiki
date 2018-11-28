@@ -4,6 +4,7 @@
 
 ### Required for a complete game:
 
+- [ ] Implement new bosses (recolours for harder versions of existing bosses, new boss for final boss??)
 - [ ] Investigate mass-loading of images/fonts :/
 - [ ] Clean up positioning of structure blueprints on the UI (two rows?, 4 and 2 maybe)
 - [ ] Implement best-first targetting for towers (cannon & bouncer)
@@ -25,6 +26,7 @@
 - [x] Another piece of enemy art (final boss????????)
 - [x] Aura tower art
 - [ ] Bouncer tower woooo
+- [ ] Bouncer projectile
 
 ### Nice/Juiciness
 - [ ] Splashscreen art! (Love Logo + our names?) - Probably don't bother unless its super quick/easy
