@@ -6,7 +6,7 @@
 
 - [ ] Add weenie impact to base cannon? (possibly do no real aoe damage to preserve current balance)
 - [ ] Allow different upgrade costs for different tower types
-- [ ] Add an 'active/selected' state to buttons for tower blueprints
+- [x] Add an 'active/selected' state to buttons for tower blueprints
 - [ ] Tom to build nuklear on a Mac and include in repo/distributions
 - [ ] Tom to create a proper itch.io page for the game/update readme to present nicely.
 
