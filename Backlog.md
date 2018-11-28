@@ -13,7 +13,6 @@
 
 ### Nice/Juiciness
 
-- [ ] Final boss mob?
 - [ ] Juicy laser tower attack animation
 - [ ] Add icons to cost tooltips for tower purchases/upgrades
 - [ ] Make projectiles continue existing after target enemy dies (???)
