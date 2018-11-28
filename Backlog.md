@@ -4,18 +4,13 @@
 
 ### Required for a complete game:
 
-- [x] Add weenie impact to base cannon? (possibly do no real aoe damage to preserve current balance)
-- [x] Allow different upgrade costs for different tower types
-- [x] Add an 'active/selected' state to buttons for tower blueprints
+- [ ] Implement best-first targetting for towers (cannon & bouncer)
 - [ ] Tom to build nuklear on a Mac and include in repo/distributions
 - [ ] Tom to create a proper itch.io page for the game/update readme to present nicely.
 
 ### Nice/Juiciness
 
-- [x] Add game speed options during enemy phase
-- [x] can we fix the issue with dragging the game on Windows (cap dt per frame?)
 - [ ] Final boss mob?
-- [ ] A fourth tower????
 - [ ] Juicy laser tower attack animation
 - [ ] Add icons to cost tooltips for tower purchases/upgrades
 - [ ] Make projectiles continue existing after target enemy dies (???)
@@ -25,11 +20,11 @@
 ## Art
 
 ### Required for a complete game
-- [ ] Another piece of enemy art (final boss????????)
-- [ ] Aura tower art
+- [x] Another piece of enemy art (final boss????????)
+- [x] Aura tower art
+- [ ] Bouncer tower woooo
 
 ### Nice/Juiciness
-- [ ] Another tower!
 - [ ] Splashscreen art! (Love Logo + our names?) - Probably don't bother unless its super quick/easy
 - [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
 
