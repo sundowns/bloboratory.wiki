@@ -13,7 +13,7 @@
 ### Nice/Juiciness
 
 - [ ] Add game speed options during enemy phase
-- [ ] can we fix the issue with dragging the game on Windows (cap dt per frame?)
+- [x] can we fix the issue with dragging the game on Windows (cap dt per frame?)
 - [ ] Final boss mob?
 - [ ] A fourth tower????
 - [ ] Juicy laser tower attack animation
