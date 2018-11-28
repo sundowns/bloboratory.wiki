@@ -25,15 +25,12 @@
 ## Art
 
 ### Required for a complete game
-- [x] Recolour impact animation (#3) for each element!
-- [x] Update laser tower art to point in a direction, not omni-directional
+- [ ] Another piece of enemy art (final boss????????)
+- [ ] Aura tower art
 
 ### Nice/Juiciness
 - [ ] Another tower!
-- [ ] Another piece of enemy art (final boss????????)
 - [ ] Splashscreen art! (Love Logo + our names?) - Probably don't bother unless its super quick/easy
-- [x] Rotation button image
-- [x] ~Saw on-hit animation (lil slash)~ -Probably don't bother unless its super quick/easy
 - [ ] Crucible enemy 'picker' window background + associated art (scrollbar, window close 'x' icon)
 
 ## Audio
@@ -56,5 +53,4 @@
 - [ ] Add concept of armor, change lightning mutator to reduce armor perhaps?
 - [ ] Add concept of recipes for crucible
 - [ ] Add desk fan tower? Flamethrower/pure element tower instead?
-- [x] ~Consider having enemies walk in lanes/be side-by-side throughout their route. Small, fast blobs on the outside lanes, strong/slower enemies on the inside?~ Fuck that
 - [ ] Add mechanics to unlock new base towers (a factory possibly?)
