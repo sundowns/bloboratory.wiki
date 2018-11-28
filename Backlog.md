@@ -12,7 +12,7 @@
 
 ### Nice/Juiciness
 
-- [ ] Add game speed options during enemy phase
+- [x] Add game speed options during enemy phase
 - [x] can we fix the issue with dragging the game on Windows (cap dt per frame?)
 - [ ] Final boss mob?
 - [ ] A fourth tower????
