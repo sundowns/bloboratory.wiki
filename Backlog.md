@@ -5,7 +5,6 @@
 ### Required for a complete game:
 
 - [ ] Add weenie impact to base cannon? (possibly do no real aoe damage to preserve current balance)
-- [x] Add enemy-blueprint images for large blobs vs normal ones
 - [ ] Allow different upgrade costs for different tower types
 - [ ] Add an 'active/selected' state to buttons for tower blueprints
 - [ ] Tom to build nuklear on a Mac and include in repo/distributions
@@ -13,10 +12,8 @@
 
 ### Nice/Juiciness
 
-- [ ] Draw the remaining pieces of the crucible art on screen
 - [ ] Add game speed options during enemy phase
 - [ ] can we fix the issue with dragging the game on Windows (cap dt per frame?)
-- [x] allow rotation of laser blueprint
 - [ ] Final boss mob?
 - [ ] A fourth tower????
 - [ ] Juicy laser tower attack animation
