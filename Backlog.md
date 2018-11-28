@@ -4,6 +4,7 @@
 
 ### Required for a complete game:
 
+- [ ] Clean up positioning of structure blueprints on the UI (two rows?, 4 and 2 maybe)
 - [ ] Implement best-first targetting for towers (cannon & bouncer)
 - [ ] Tom to build nuklear on a Mac and include in repo/distributions
 - [ ] Tom to create a proper itch.io page for the game/update readme to present nicely.
