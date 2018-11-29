@@ -4,7 +4,7 @@
 
 ### Required for a complete game:
 
-- [ ] Investigate mass-loading of images/fonts :/. Possibly images/fonts being used in nuklear updates?
+- [x] Investigate mass-loading of images/fonts :/. Possibly images/fonts being used in nuklear updates?
 - [ ] Implement best-first targetting for towers (cannon & bouncer)
 - [ ] Tom to build nuklear on a Mac and include in repo/distributions
 - [ ] Tom to create a proper itch.io page for the game/update readme to present nicely.
@@ -20,7 +20,7 @@
 ## Art
 
 ### Required for a complete game
-- [ ] Bouncer tower woooo
+- [x] Bouncer tower woooo
 - [ ] Bouncer projectile
 
 ### Nice/Juiciness
