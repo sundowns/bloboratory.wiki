@@ -4,7 +4,6 @@
 
 ### Required for a complete game:
 
-- [ ] Implement new bosses (recolours for harder versions of existing bosses, new boss for final boss??)
 - [ ] Investigate mass-loading of images/fonts :/. Possibly images/fonts being used in nuklear updates?
 - [ ] Implement best-first targetting for towers (cannon & bouncer)
 - [ ] Tom to build nuklear on a Mac and include in repo/distributions
