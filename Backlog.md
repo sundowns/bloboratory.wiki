@@ -20,8 +20,6 @@
 ## Art
 
 ### Required for a complete game
-- [x] Another piece of enemy art (final boss????????)
-- [x] Aura tower art
 - [ ] Bouncer tower woooo
 - [ ] Bouncer projectile
 
@@ -38,7 +36,6 @@
 
 ### Nice/Juiciness
 - [ ] Boss wave music!
-- [x] Victory tune/sound/music
 - [ ] Defeat tune/sound/music
 
 -------------------
