@@ -5,11 +5,14 @@
 ### Required for a complete game:
 
 - [ ] Tom to create a proper itch.io page for the game/update readme to present nicely.
+- [ ] Tom to rename repo
+- [ ] Attempt to make the game resizable with current locked aspect ratio (small screens cant play it :( ). AT LEAST support 1024x768. 
+- [ ] Look into crash / weird issue with music? Are they related? Can we dump stderr to a file?
 - [ ] Implement new bouncer projectiles
 
 ### Nice/Juiciness
 
-- [ ] Attempt recursive enemy-index based targetting for bouncer projectiles
+- [x] ~Attempt recursive enemy-index based targetting for bouncer projectiles~ Negative, doesn't make sense with different speed enemies
 - [ ] Juicy laser tower attack animation
 - [ ] Add icons to cost tooltips for tower purchases/upgrades
 - [ ] Make projectiles continue existing after target enemy dies (???)
