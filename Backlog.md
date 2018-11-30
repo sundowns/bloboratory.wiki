@@ -8,7 +8,7 @@
 - [ ] Tom to rename repo
 - [ ] ~Attempt to make the game resizable with current locked aspect ratio (small screens cant play it :( ). AT LEAST support 1024x768.~ fuck this and fuck your shitty small screen
 - [ ] Look into random crashing
-- [ ] Implement new bouncer projectiles
+- [x] Implement new bouncer projectiles
 
 ### Nice/Juiciness
 
