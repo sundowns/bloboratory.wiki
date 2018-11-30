@@ -4,13 +4,12 @@
 
 ### Required for a complete game:
 
-- [x] Investigate mass-loading of images/fonts :/. Possibly images/fonts being used in nuklear updates?
-- [x] Implement best-first targetting for towers (cannon & bouncer)
-- [x] Tom to build nuklear on a Mac and include in repo/distributions
 - [ ] Tom to create a proper itch.io page for the game/update readme to present nicely.
+- [ ] Implement new bouncer projectiles
 
 ### Nice/Juiciness
 
+- [ ] Attempt recursive enemy-index based targetting for bouncer projectiles
 - [ ] Juicy laser tower attack animation
 - [ ] Add icons to cost tooltips for tower purchases/upgrades
 - [ ] Make projectiles continue existing after target enemy dies (???)
