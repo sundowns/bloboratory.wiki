@@ -6,7 +6,7 @@
 
 - [ ] Tom to create a proper itch.io page for the game/update readme to present nicely.
 - [ ] Tom to rename repo
-- [ ] Attempt to make the game resizable with current locked aspect ratio (small screens cant play it :( ). AT LEAST support 1024x768. 
+- [ ] ~Attempt to make the game resizable with current locked aspect ratio (small screens cant play it :( ). AT LEAST support 1024x768.~ fuck this and fuck your shitty small screen
 - [ ] Look into random crashing
 - [ ] Implement new bouncer projectiles
 
